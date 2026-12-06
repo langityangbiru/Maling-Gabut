@@ -11,10 +11,14 @@
     </style>
 
     <!-- Base application theme. Dark bars with light icons by default. -->
-    <<style name="AppTheme" parent="@style/BaseAppTheme">
+    <style name="AppTheme" parent="@style/BaseAppTheme">
     <item name="android:windowLightStatusBar">false</item>
     <item name="android:windowLightNavigationBar">false</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowTranslucentNavigation">true</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
 </style>
+
 
     <!-- No fullscreen parent: the splash keeps the status bar, like the design. -->
     <style name="SplashTheme" parent="@android:style/Theme.NoTitleBar">
